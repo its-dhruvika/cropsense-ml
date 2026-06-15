@@ -1,0 +1,13 @@
+feature,mean_abs_shap
+wetness_index,0.8734464
+humidity,0.781172
+temperature,0.38821438
+humidity_temp_index,0.26438466
+n_pk_ratio,0.19717802
+rainfall,0.15108871
+ph_deviation,0.11742399
+N,0.114645064
+K,0.095847264
+P,0.075452715
+ph,0.07480107
+k_deficiency,0.02609393
